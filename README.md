@@ -41,9 +41,10 @@
 
 ## 📊 System Analysis and Design Diagrams
 - **ER Diagram**
-<img width="2941" height="2034" alt="ER diagram drawio" src="https://github.com/user-attachments/assets/f49f989e-e80c-4030-b839-021bb3423910" />
+<img width="2941" height="2034" alt="ER diagram drawio" src="https://github.com/user-attachments/assets/64b1b2f8-ae44-4523-82e1-f61fb85491c8" />
 
 - **Use Case Diagram**
-<img width="851" height="1001" alt="use case diagram drawio" src="https://github.com/user-attachments/assets/1c4e2273-aad0-4a29-acc5-e5d769ea9276" />
+<img width="851" height="1001" alt="use case diagram drawio" src="https://github.com/user-attachments/assets/6e06f6b9-3275-44a1-896e-04ef24f7322e" />
+
 
 
